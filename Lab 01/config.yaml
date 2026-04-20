@@ -1,0 +1,8 @@
+database:
+  host: "localhost"
+  port: 5432
+  user: "admin"
+
+settings:
+  debug: true
+  threshold: 0.5
